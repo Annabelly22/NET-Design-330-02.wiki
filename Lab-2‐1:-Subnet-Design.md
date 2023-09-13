@@ -4,12 +4,13 @@ Setting access and trunk ports on switch
 Configure interfaces in "ranges"
 
 ## Accessing Privileged EXEC Mode (Enable Mode):<br>
-**Enter privileged exec mode:** enable<br>
+**Enter privileged exec mode:** 
+enable<br>
 You will know you are in enable mode when the prompt changes from ">" to "#" (e.g., Switch> to Switch#).<br>
 **Accessing Global Configuration Mode:**<br>
 
 
-**Enter global configuration mode: **
+**Enter global configuration mode:**<br>
 configure terminal or config t
 You will know you are in global configuration mode when the prompt changes to (config)#.<br>
 **Creating VLANs:**
