@@ -1,5 +1,5 @@
 
-<h1>Lab 4-1: Console to Cisco Multi-Layer Switch</h1><br>
+<h1>Console to Cisco Multi-Layer Switch</h1><br>
 
 ## Console into Catalyst Switch using Putty<br>
 * Plug the serial console cable (light blue) into a USB port on the workstation.<br>
