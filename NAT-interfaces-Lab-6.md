@@ -1,6 +1,6 @@
 ## LAB 6-1
 <br>
-1. We set the NAT interfacews with the following commands:<br>
+1. We set the NAT interfaces with the following commands:<br>
 On router 1:<br>
 Router>enable<br>
 Router#configure terminal<br>
