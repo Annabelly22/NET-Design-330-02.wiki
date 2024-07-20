@@ -21,7 +21,7 @@ Concepts related to OSPF:
 
 OSPF is widely used in enterprise networks and Internet Service Provider (ISP) networks due to its scalability, fast convergence, and support for complex network topologies. It is an important protocol for efficient and reliable routing in large networks.
 
-##  Steps and explanation of configuring OSPFConfigure OSPF Authentication
+##  Configuring OSPF Authentication
 Configuration required to setup ospf authentication required on R1 through R4<br>
 - Enter the OSPF configuration mode on router:
 ```
